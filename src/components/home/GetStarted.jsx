@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function GetStarted() {
     return (
-        <section className="mt-24 px-5 sm:mt-32 sm:px-8 lg:mt-50 lg:px-16 xl:px-48">
+        <section className="mt-24 px-5 sm:mt-32 sm:px-8 lg:mt-40 lg:px-16 xl:px-48">
             <div className="flex justify-center rounded-3xl bg-linear-to-r from-[#00295F] from-0% via-[#0952B3] via-70% to-[#117BCC] to-100% px-5 py-12 sm:rounded-4xl sm:px-8 sm:py-14 lg:px-14 lg:py-18">
                 <div className="w-full max-w-156">
                     <h3 className="font-primary text-center text-3xl leading-tight font-semibold tracking-tighter text-white sm:text-4xl lg:text-[52px] lg:leading-16">

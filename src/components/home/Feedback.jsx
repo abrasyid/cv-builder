@@ -45,7 +45,7 @@ function Feedback() {
     return (
         <section
             id="feedback"
-            className="mt-24 scroll-mt-24 justify-items-center px-5 sm:mt-32 sm:px-8 lg:mt-60 lg:scroll-mt-30 lg:px-16 xl:px-36"
+            className="mt-24 scroll-mt-24 justify-items-center px-5 sm:mt-32 sm:px-8 lg:mt-50 lg:scroll-mt-30 lg:px-16 xl:px-36"
         >
             <h2 className="font-primary text-primary text-center text-2xl font-semibold tracking-tight sm:text-3xl lg:text-4xl">
                 Sampaikan feedback anda!

@@ -2,7 +2,7 @@ function Features() {
     return (
         <section
             id="features"
-            className="mt-24 scroll-mt-24 space-y-8 border-b border-[#E7ECF2] bg-[#FAFBFD] px-5 pt-16 pb-20 sm:mt-32 sm:space-y-10 sm:px-8 sm:pt-20 sm:pb-24 lg:mt-40 lg:scroll-mt-10 lg:space-y-15 lg:px-16 lg:pt-30 lg:pb-40 xl:px-36"
+            className="mt-24 scroll-mt-24 space-y-8 border-b border-[#E7ECF2] bg-[#FAFBFD] px-5 pt-16 pb-20 sm:mt-32 sm:space-y-10 sm:px-8 sm:pt-20 sm:pb-24 lg:mt-40 lg:scroll-mt-10 lg:space-y-15 lg:px-16 lg:pt-30 lg:pb-30 xl:px-36"
         >
             <div className="justify-items-start">
                 <h2 className="font-primary text-primary text-2xl font-semibold tracking-tight sm:text-3xl lg:text-4xl">

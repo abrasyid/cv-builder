@@ -2,7 +2,7 @@ function Steps() {
     return (
         <section
             id="steps"
-            className="mt-24 scroll-mt-24 space-y-8 px-5 sm:mt-32 sm:px-8 sm:space-y-10 lg:mt-50 lg:scroll-mt-40 lg:space-y-15 lg:px-16 xl:px-36"
+            className="mt-24 scroll-mt-24 space-y-8 px-5 sm:mt-32 sm:space-y-10 sm:px-8 lg:mt-40 lg:scroll-mt-40 lg:space-y-15 lg:px-16 xl:px-36"
         >
             <div className="justify-items-center text-center">
                 <h2 className="font-primary text-primary text-2xl font-semibold tracking-tight sm:text-3xl lg:text-4xl">
